@@ -40,6 +40,7 @@ product=A.dot(x)
 print("The product of matrices Ax is " , product)
 
 #question1(d)
+#linalg stands for linear alger
 B= product
 print(B)
 array=np.linalg.inv(B)
